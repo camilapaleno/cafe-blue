@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Antic+Didone&family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Antic Didone", serif;
+  font-weight: 800;
+}
+
+.App {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background-color: #F2EFEA;
+}
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-section canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  object-position: center;
+}
+
+.nav {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  display: flex;
+  padding: 0 10px;
+  justify-content: space-between;
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+}
+
+.nav ul li {
+  padding: 1rem;
+}
+
+.nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.nav ul li a:hover {
+  font-weight: bold;
+}
+
+p.bottom {
+  display: block;
+  position: absolute;
+  bottom: 0;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.hero-logo {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translate3d(-10%, 15vh, 0) scale3d(2, 2, 1);
+  transform-style: preserve-3d;
+  will-change: transform;
+  z-index: 10;
+  width: 200px;
+  padding: 1rem;
+  height: auto;
+  transition: none;
+}
+
+.hero-logo .logo-path {
+  fill: #fff;
+  transition: fill 0.1s ease-out;
+}
+
+p.bottom {
+  display: block;
+  position: absolute;
+  bottom: 0;
+  margin: 0 auto;
+  width: 100%;
+  text-align: center;
+  color: #fff;
+  padding: 1rem;
+}
+
+.description {
+  width: 600px;
+  margin: 15vh auto;
+}
+
+.description h4 {
+  font-size: 21px;
+  text-align: center;
+}
+
+.description p {
+  font-size: 14px;
+  text-align: center;
+}
+
+.images {
+  display: flex;
+  max-width: 1430px;
+  padding: 1rem;
+  margin: 0 auto;
+  width: 100%;
+  justify-content: space-around;
+}
+
+.images img {
+  width: 32%;
+}

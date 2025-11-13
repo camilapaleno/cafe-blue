@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/cafe-blue/static/css/main.33acb371.css",
+    "main.js": "/cafe-blue/static/js/main.852e6966.js",
+    "static/js/453.b49753d0.chunk.js": "/cafe-blue/static/js/453.b49753d0.chunk.js",
+    "static/media/Anaktoria.ttf": "/cafe-blue/static/media/Anaktoria.ee69391ded18ae16a97f.ttf",
+    "static/media/DSC_6539.jpg": "/cafe-blue/static/media/DSC_6539.b9f38869cca523e7f272.jpg",
+    "static/media/DSC_6670.jpg": "/cafe-blue/static/media/DSC_6670.8b52973034b0e9d68c71.jpg",
+    "static/media/DSC_6764.jpg": "/cafe-blue/static/media/DSC_6764.dc4a97d0d48ab92424cd.jpg",
+    "static/media/leaf-l-black.png": "/cafe-blue/static/media/leaf-l-black.8fdfe789bae7f29903ee.png",
+    "static/media/leaf-r-black.png": "/cafe-blue/static/media/leaf-r-black.b5f5301e6a9ea1c3317a.png",
+    "static/media/cafe-blue-leaf.png": "/cafe-blue/static/media/cafe-blue-leaf.b7cbfaa3cfe4c9e98e75.png",
+    "static/media/cafe-blue-logo.png": "/cafe-blue/static/media/cafe-blue-logo.ca69a6358dfce2cd74bc.png",
+    "index.html": "/cafe-blue/index.html",
+    "main.33acb371.css.map": "/cafe-blue/static/css/main.33acb371.css.map",
+    "main.852e6966.js.map": "/cafe-blue/static/js/main.852e6966.js.map",
+    "453.b49753d0.chunk.js.map": "/cafe-blue/static/js/453.b49753d0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.33acb371.css",
+    "static/js/main.852e6966.js"
+  ]
+}
